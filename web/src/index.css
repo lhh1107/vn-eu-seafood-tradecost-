@@ -1,0 +1,219 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ============================================================================
+   ANTI-AI EDITORIAL MARITIME PALETTE
+   Light: Warm Alabaster Paper + Deep Prussian Navy + Cargo Terracotta + Verdigris
+   Dark : Deep Harbor Carbon Obsidian + Warm Ivory + Cargo Coral + Brass Gold
+   ============================================================================ */
+:root {
+  --bg-canvas: #f6f3ec;
+  --bg-card: #ffffff;
+  --bg-subtle: #efece4;
+  --bg-muted: #e5dfd3;
+  --border-soft: #e4ded2;
+  --border-strong: #cfc7b8;
+  --text-main: #111820;
+  --text-sub: #44505c;
+  --text-muted: #6c7782;
+
+  --brand-ink: #102a43;
+  --brand-ink-hover: #0a1f33;
+  --brand-signal: #c84b31;
+  --brand-teal: #0d6e5b;
+  --brand-brass: #b5670e;
+  --brand-crimson: #b42318;
+
+  --shadow-card: 0 1px 2px rgba(17, 24, 32, 0.04), 0 8px 24px -10px rgba(16, 42, 67, 0.08);
+  --shadow-card-hover: 0 4px 14px rgba(17, 24, 32, 0.06), 0 14px 32px -12px rgba(200, 75, 49, 0.14);
+
+  --font-serif: "Newsreader", Georgia, serif;
+  --font-sans: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.dark {
+  --bg-canvas: #0b0e11;
+  --bg-card: #13181e;
+  --bg-subtle: #192029;
+  --bg-muted: #222b36;
+  --border-soft: #222b36;
+  --border-strong: #323e4d;
+  --text-main: #f4f0e6;
+  --text-sub: #b8c2cc;
+  --text-muted: #828e9b;
+
+  --brand-ink: #f4f0e6;
+  --brand-ink-hover: #ffffff;
+  --brand-signal: #e86a4d;
+  --brand-teal: #2ec4a6;
+  --brand-brass: #e5a93b;
+  --brand-crimson: #f05252;
+
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.45), 0 14px 32px -14px rgba(0, 0, 0, 0.72);
+  --shadow-card-hover: 0 6px 24px -8px rgba(232, 106, 77, 0.22);
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--text-main);
+  overflow-x: hidden;
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+.font-editorial {
+  font-family: var(--font-serif);
+  letter-spacing: -0.015em;
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle architectural blueprint paper texture */
+.bg-chart-paper {
+  background-image:
+    linear-gradient(to right, rgba(16, 42, 67, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 42, 67, 0.035) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.dark .bg-chart-paper {
+  background-image:
+    linear-gradient(to right, rgba(244, 240, 230, 0.025) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(244, 240, 230, 0.025) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.editorial-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-card);
+  transition: border-color 200ms ease, box-shadow 200ms ease, background-color 200ms ease;
+}
+
+.editorial-subtle {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-soft);
+}
+
+.editorial-input {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  color: var(--text-main);
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.editorial-input:focus {
+  outline: none;
+  border-color: var(--brand-signal);
+  box-shadow: 0 0 0 3px rgba(200, 75, 49, 0.14);
+}
+
+/* Magic UI Border Beam Animation */
+@keyframes border-beam-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.border-beam-ring {
+  animation: border-beam-spin 11s linear infinite;
+}
+
+/* Magic UI Marquee Telemetry Strip */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 42s linear infinite;
+}
+
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+/* Animated Sea Route Dash */
+@keyframes sea-dash {
+  to {
+    stroke-dashoffset: -24;
+  }
+}
+
+.animate-sea-route {
+  stroke-dasharray: 6 6;
+  animation: sea-dash 1.3s linear infinite;
+}
+
+/* Tactile Range Slider */
+input[type="range"].maritime-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--bg-muted);
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].maritime-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 999px;
+  background: var(--brand-signal);
+  border: 3px solid var(--bg-card);
+  box-shadow: 0 1px 5px rgba(200, 75, 49, 0.45);
+  transition: transform 150ms ease;
+}
+
+input[type="range"].maritime-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--brand-signal);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .border-beam-ring,
+  .marquee-track,
+  .animate-sea-route {
+    animation: none !important;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111820 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .editorial-card {
+    box-shadow: none !important;
+    border: 1px solid #d4cfc4 !important;
+    break-inside: avoid;
+  }
+}

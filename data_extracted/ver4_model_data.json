@@ -1,0 +1,803 @@
+{
+  "source": "Extracted read-only from F:/Trade Cost/Ver4 (Manuscript Ver4)",
+  "econometric_params": {
+    "theta_endo": 3.555,
+    "sigma_endo": 4.555,
+    "theta_het": 3.7419,
+    "b_ddd_m1": -0.9023,
+    "b_ero_m1": 4.7452,
+    "b_att_m1": -0.6739,
+    "ave_overall_pct": 20.87,
+    "ave_by_species": {
+      "tuna": {
+        "att_log": -0.6999,
+        "drop_pct": -50.34,
+        "ave_pct": 20.57
+      },
+      "ceph": {
+        "att_log": -0.3832,
+        "drop_pct": -31.83,
+        "ave_pct": 10.78
+      },
+      "crab": {
+        "att_log": -0.7192,
+        "drop_pct": -51.29,
+        "ave_pct": 21.19
+      },
+      "aquaculture": {
+        "att_log": 0.0,
+        "drop_pct": 0.0,
+        "ave_pct": 0.0
+      },
+      "other_wild": {
+        "att_log": -0.6739,
+        "drop_pct": -49.03,
+        "ave_pct": 20.87
+      }
+    },
+    "b_es_2023": -1.133834920190448,
+    "lntar_vnm_2023": 0.01623,
+    "shock_log_sc1": 0.8253,
+    "shock_log_sc3": 1.1915,
+    "p_product_usd_t": 6546.11,
+    "lwe_default": 2.1,
+    "base_catch_mt": 3.644,
+    "msy_ceilings_mt": {
+      "rimf_bio_msy_mean": 2.45,
+      "rimf_bio_msy_upper": 2.63,
+      "policy_tac_2030": 2.8,
+      "historical_peak_cap": 3.8
+    }
+  },
+  "ge_9region": {
+    "regions": [
+      "VNM",
+      "EU27",
+      "CHN",
+      "USA",
+      "JPN",
+      "IDN",
+      "THA",
+      "NOR",
+      "ROW"
+    ],
+    "alpha_vec": [
+      0.0085,
+      0.0018,
+      0.0035,
+      0.0012,
+      0.003,
+      0.009,
+      0.0065,
+      0.012,
+      0.0025
+    ],
+    "s_i": {
+      "VNM": 0.5705,
+      "EU27": 0.381,
+      "CHN": 0.72,
+      "USA": 0.25,
+      "JPN": 0.52,
+      "IDN": 0.78,
+      "THA": 0.42,
+      "NOR": 0.18,
+      "ROW": 0.6
+    },
+    "vnm_tot_exp_2023_musd": 1395.560425,
+    "X_base_2023_musd": [
+      [
+        1853.707154,
+        169.90907,
+        65.882589,
+        381.85517,
+        161.279892,
+        0.117781,
+        93.417101,
+        1.270387,
+        521.828435
+      ],
+      [
+        17.842335,
+        5763.365494,
+        51.536708,
+        255.415295,
+        380.404133,
+        5.713786,
+        24.00788,
+        4.045633,
+        750.735605
+      ],
+      [
+        69.64676,
+        194.822912,
+        5554.881005,
+        87.700991,
+        535.707921,
+        19.045656,
+        208.256978,
+        0.065645,
+        1044.984639
+      ],
+      [
+        11.624041,
+        4.224217,
+        78.555263,
+        105.116331,
+        22.500363,
+        5.397777,
+        7.7771,
+        0.004366,
+        185.265867
+      ],
+      [
+        29.095427,
+        8.902183,
+        25.535509,
+        34.964263,
+        262.302627,
+        2.316698,
+        54.79055,
+        0.041902,
+        86.47897
+      ],
+      [
+        38.22374,
+        198.194761,
+        80.284781,
+        601.110788,
+        211.032483,
+        5688.251609,
+        110.214297,
+        0.04336,
+        365.274449
+      ],
+      [
+        33.596347,
+        54.801263,
+        26.221697,
+        584.29624,
+        286.395981,
+        0.469098,
+        1714.715395,
+        4.148503,
+        1378.011179
+      ],
+      [
+        12.934871,
+        38.205963,
+        8.786058,
+        77.835442,
+        6.350379,
+        2.224221,
+        0.320498,
+        41.894785,
+        44.196587
+      ],
+      [
+        343.494692,
+        3743.570917,
+        2060.681548,
+        2134.826256,
+        1223.086939,
+        85.569596,
+        1254.854085,
+        11.60249,
+        24426.674954
+      ]
+    ]
+  },
+  "ver4_hs6_tariffs": {
+    "030231": {
+      "gsp_2019": 9.25,
+      "evfta_2020": 5.4,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0,
+      "wild_caught": 1,
+      "species_group": "tuna"
+    },
+    "030232": {
+      "gsp_2019": 9.25,
+      "evfta_2020": 5.4,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.3749,
+      "wild_caught": 1,
+      "species_group": "tuna"
+    },
+    "030233": {
+      "gsp_2019": 9.25,
+      "evfta_2020": 5.4,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0,
+      "wild_caught": 1,
+      "species_group": "tuna"
+    },
+    "030234": {
+      "gsp_2019": 9.25,
+      "evfta_2020": 5.4,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0,
+      "wild_caught": 1,
+      "species_group": "tuna"
+    },
+    "030235": {
+      "gsp_2019": 9.25,
+      "evfta_2020": 5.4,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0,
+      "wild_caught": 1,
+      "species_group": "tuna"
+    },
+    "030271": {
+      "gsp_2019": 4.5,
+      "evfta_2020": 4.5,
+      "evfta_2021": 4.0,
+      "evfta_2022": 2.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0255,
+      "wild_caught": 0,
+      "species_group": "tilapia"
+    },
+    "030272": {
+      "gsp_2019": 4.5,
+      "evfta_2020": 4.5,
+      "evfta_2021": 4.0,
+      "evfta_2022": 2.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0474,
+      "wild_caught": 0,
+      "species_group": "panga"
+    },
+    "030323": {
+      "gsp_2019": 4.5,
+      "evfta_2020": 4.5,
+      "evfta_2021": 4.5,
+      "evfta_2022": 4.0,
+      "evfta_2023": 2.6,
+      "eu27_exp_2023_musd": 3.6868,
+      "wild_caught": 0,
+      "species_group": "tilapia"
+    },
+    "030324": {
+      "gsp_2019": 4.5,
+      "evfta_2020": 4.5,
+      "evfta_2021": 4.0,
+      "evfta_2022": 2.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 8.0719,
+      "wild_caught": 0,
+      "species_group": "panga"
+    },
+    "030341": {
+      "gsp_2019": 9.25,
+      "evfta_2020": 5.4,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0,
+      "wild_caught": 1,
+      "species_group": "tuna"
+    },
+    "030342": {
+      "gsp_2019": 9.25,
+      "evfta_2020": 5.4,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 6.9584,
+      "wild_caught": 1,
+      "species_group": "tuna"
+    },
+    "030343": {
+      "gsp_2019": 9.25,
+      "evfta_2020": 5.4,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0199,
+      "wild_caught": 1,
+      "species_group": "tuna"
+    },
+    "030431": {
+      "gsp_2019": 5.5,
+      "evfta_2020": 5.5,
+      "evfta_2021": 5.5,
+      "evfta_2022": 5.5,
+      "evfta_2023": 4.5,
+      "eu27_exp_2023_musd": 0.0561,
+      "wild_caught": 0,
+      "species_group": "tilapia"
+    },
+    "030432": {
+      "gsp_2019": 5.5,
+      "evfta_2020": 5.5,
+      "evfta_2021": 4.5,
+      "evfta_2022": 2.2,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 1.8848,
+      "wild_caught": 0,
+      "species_group": "panga"
+    },
+    "030451": {
+      "gsp_2019": 4.5,
+      "evfta_2020": 4.5,
+      "evfta_2021": 4.0,
+      "evfta_2022": 2.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0024,
+      "wild_caught": 0,
+      "species_group": "tilapia"
+    },
+    "030452": {
+      "gsp_2019": 4.5,
+      "evfta_2020": 2.62,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0,
+      "wild_caught": 0,
+      "species_group": "panga"
+    },
+    "030461": {
+      "gsp_2019": 5.5,
+      "evfta_2020": 5.5,
+      "evfta_2021": 5.5,
+      "evfta_2022": 5.5,
+      "evfta_2023": 4.5,
+      "eu27_exp_2023_musd": 0.9611,
+      "wild_caught": 0,
+      "species_group": "tilapia"
+    },
+    "030462": {
+      "gsp_2019": 5.5,
+      "evfta_2020": 4.92,
+      "evfta_2021": 2.7,
+      "evfta_2022": 1.3,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 156.9113,
+      "wild_caught": 0,
+      "species_group": "panga"
+    },
+    "030487": {
+      "gsp_2019": 14.5,
+      "evfta_2020": 14.08,
+      "evfta_2021": 9.0,
+      "evfta_2022": 4.5,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 68.9836,
+      "wild_caught": 1,
+      "species_group": "tuna"
+    },
+    "030614": {
+      "gsp_2019": 2.6,
+      "evfta_2020": 1.52,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.5838,
+      "wild_caught": 1,
+      "species_group": "crab"
+    },
+    "030617": {
+      "gsp_2019": 4.2,
+      "evfta_2020": 2.45,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 244.5775,
+      "wild_caught": 0,
+      "species_group": "shrimp"
+    },
+    "030624": {
+      "gsp_2019": 2.6,
+      "evfta_2020": 1.52,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0274,
+      "wild_caught": 1,
+      "species_group": "crab"
+    },
+    "030636": {
+      "gsp_2019": 4.2,
+      "evfta_2020": 2.45,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.6596,
+      "wild_caught": 0,
+      "species_group": "shrimp"
+    },
+    "030741": {
+      "gsp_2019": 2.88,
+      "evfta_2020": 1.68,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0857,
+      "wild_caught": 1,
+      "species_group": "ceph"
+    },
+    "030749": {
+      "gsp_2019": 2.96,
+      "evfta_2020": 1.94,
+      "evfta_2021": 0.49,
+      "evfta_2022": 0.29,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.3529,
+      "wild_caught": 1,
+      "species_group": "ceph"
+    },
+    "030751": {
+      "gsp_2019": 2.8,
+      "evfta_2020": 1.63,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 0.0004,
+      "wild_caught": 1,
+      "species_group": "ceph"
+    },
+    "030759": {
+      "gsp_2019": 2.8,
+      "evfta_2020": 1.63,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 8.5034,
+      "wild_caught": 1,
+      "species_group": "ceph"
+    },
+    "160414": {
+      "gsp_2019": 20.6,
+      "evfta_2020": 20.6,
+      "evfta_2021": 19.85,
+      "evfta_2022": 18.95,
+      "evfta_2023": 18.05,
+      "eu27_exp_2023_musd": 71.9182,
+      "wild_caught": 1,
+      "species_group": "tuna"
+    },
+    "160510": {
+      "gsp_2019": 2.8,
+      "evfta_2020": 2.8,
+      "evfta_2021": 2.8,
+      "evfta_2022": 2.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 5.2876,
+      "wild_caught": 1,
+      "species_group": "crab"
+    },
+    "160521": {
+      "gsp_2019": 7.0,
+      "evfta_2020": 7.0,
+      "evfta_2021": 7.0,
+      "evfta_2022": 7.0,
+      "evfta_2023": 7.0,
+      "eu27_exp_2023_musd": 98.9108,
+      "wild_caught": 0,
+      "species_group": "shrimp"
+    },
+    "160529": {
+      "gsp_2019": 7.0,
+      "evfta_2020": 7.0,
+      "evfta_2021": 7.0,
+      "evfta_2022": 7.0,
+      "evfta_2023": 7.0,
+      "eu27_exp_2023_musd": 87.6719,
+      "wild_caught": 0,
+      "species_group": "shrimp"
+    },
+    "160554": {
+      "gsp_2019": 7.0,
+      "evfta_2020": 4.08,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 5.1658,
+      "wild_caught": 1,
+      "species_group": "ceph"
+    },
+    "160555": {
+      "gsp_2019": 7.0,
+      "evfta_2020": 4.08,
+      "evfta_2021": 0.0,
+      "evfta_2022": 0.0,
+      "evfta_2023": 0.0,
+      "eu27_exp_2023_musd": 1.647,
+      "wild_caught": 1,
+      "species_group": "ceph"
+    }
+  },
+  "event_study": [
+    {
+      "year": 2012,
+      "coef": 0.0925,
+      "se": 0.1123,
+      "ci_low": -0.1276,
+      "ci_high": 0.3127
+    },
+    {
+      "year": 2013,
+      "coef": 0.1346,
+      "se": 0.1043,
+      "ci_low": -0.0699,
+      "ci_high": 0.339
+    },
+    {
+      "year": 2014,
+      "coef": 0.0451,
+      "se": 0.0495,
+      "ci_low": -0.0519,
+      "ci_high": 0.1421
+    },
+    {
+      "year": 2015,
+      "coef": -0.0451,
+      "se": 0.0495,
+      "ci_low": -0.1421,
+      "ci_high": 0.0519
+    },
+    {
+      "year": 2016,
+      "coef": -0.2183,
+      "se": 0.0746,
+      "ci_low": -0.3646,
+      "ci_high": -0.072
+    },
+    {
+      "year": 2017,
+      "coef": -0.5296,
+      "se": 0.1944,
+      "ci_low": -0.9106,
+      "ci_high": -0.1485
+    },
+    {
+      "year": 2018,
+      "coef": -0.701,
+      "se": 0.1961,
+      "ci_low": -1.0853,
+      "ci_high": -0.3168
+    },
+    {
+      "year": 2019,
+      "coef": -0.7081,
+      "se": 0.1669,
+      "ci_low": -1.0352,
+      "ci_high": -0.3811
+    },
+    {
+      "year": 2020,
+      "coef": -0.7616,
+      "se": 0.1842,
+      "ci_low": -1.1226,
+      "ci_high": -0.4007
+    },
+    {
+      "year": 2021,
+      "coef": -0.8715,
+      "se": 0.1723,
+      "ci_low": -1.2093,
+      "ci_high": -0.5338
+    },
+    {
+      "year": 2022,
+      "coef": -1.0449,
+      "se": 0.1756,
+      "ci_low": -1.3891,
+      "ci_high": -0.7007
+    },
+    {
+      "year": 2023,
+      "coef": -1.1338,
+      "se": 0.1688,
+      "ci_low": -1.4647,
+      "ci_high": -0.803
+    }
+  ],
+  "table3_counterfactual": [
+    {
+      "year": 2012,
+      "actual_wild": 191.72,
+      "actual_farmed": 589.82,
+      "cf_static": 191.72,
+      "loss_static": 0.0,
+      "cf_dynamic": 191.72,
+      "loss_dynamic": 0.0,
+      "evfta_eroded": 0.0,
+      "mean_tariff_wild": 6.42,
+      "pct_shortfall_dyn": 0.0
+    },
+    {
+      "year": 2013,
+      "actual_wild": 198.18,
+      "actual_farmed": 598.1,
+      "cf_static": 198.18,
+      "loss_static": 0.0,
+      "cf_dynamic": 198.18,
+      "loss_dynamic": 0.0,
+      "evfta_eroded": 0.0,
+      "mean_tariff_wild": 6.42,
+      "pct_shortfall_dyn": 0.0
+    },
+    {
+      "year": 2014,
+      "actual_wild": 192.84,
+      "actual_farmed": 741.86,
+      "cf_static": 192.84,
+      "loss_static": 0.0,
+      "cf_dynamic": 192.84,
+      "loss_dynamic": 0.0,
+      "evfta_eroded": 0.0,
+      "mean_tariff_wild": 6.42,
+      "pct_shortfall_dyn": 0.0
+    },
+    {
+      "year": 2015,
+      "actual_wild": 155.06,
+      "actual_farmed": 637.94,
+      "cf_static": 155.06,
+      "loss_static": 0.0,
+      "cf_dynamic": 155.06,
+      "loss_dynamic": 0.0,
+      "evfta_eroded": 0.0,
+      "mean_tariff_wild": 6.41,
+      "pct_shortfall_dyn": 0.0
+    },
+    {
+      "year": 2016,
+      "actual_wild": 148.05,
+      "actual_farmed": 638.45,
+      "cf_static": 148.05,
+      "loss_static": 0.0,
+      "cf_dynamic": 148.05,
+      "loss_dynamic": 0.0,
+      "evfta_eroded": 0.0,
+      "mean_tariff_wild": 6.41,
+      "pct_shortfall_dyn": 0.0
+    },
+    {
+      "year": 2017,
+      "actual_wild": 237.69,
+      "actual_farmed": 722.67,
+      "cf_static": 257.89,
+      "loss_static": 20.2,
+      "cf_dynamic": 247.44,
+      "loss_dynamic": 9.75,
+      "evfta_eroded": 0.0,
+      "mean_tariff_wild": 6.42,
+      "pct_shortfall_dyn": 3.94
+    },
+    {
+      "year": 2018,
+      "actual_wild": 215.2,
+      "actual_farmed": 796.29,
+      "cf_static": 346.73,
+      "loss_static": 131.53,
+      "cf_dynamic": 309.93,
+      "loss_dynamic": 94.73,
+      "evfta_eroded": 0.0,
+      "mean_tariff_wild": 6.42,
+      "pct_shortfall_dyn": 30.57
+    },
+    {
+      "year": 2019,
+      "actual_wild": 195.69,
+      "actual_farmed": 684.48,
+      "cf_static": 306.93,
+      "loss_static": 111.24,
+      "cf_dynamic": 277.93,
+      "loss_dynamic": 82.25,
+      "evfta_eroded": 0.0,
+      "mean_tariff_wild": 6.42,
+      "pct_shortfall_dyn": 29.59
+    },
+    {
+      "year": 2020,
+      "actual_wild": 181.51,
+      "actual_farmed": 629.75,
+      "cf_static": 284.69,
+      "loss_static": 103.18,
+      "cf_dynamic": 271.7,
+      "loss_dynamic": 90.19,
+      "evfta_eroded": 5.45,
+      "mean_tariff_wild": 5.4,
+      "pct_shortfall_dyn": 33.19
+    },
+    {
+      "year": 2021,
+      "actual_wild": 197.4,
+      "actual_farmed": 663.16,
+      "cf_static": 354.07,
+      "loss_static": 156.66,
+      "cf_dynamic": 365.69,
+      "loss_dynamic": 168.29,
+      "evfta_eroded": 26.7,
+      "mean_tariff_wild": 3.55,
+      "pct_shortfall_dyn": 46.02
+    },
+    {
+      "year": 2022,
+      "actual_wild": 197.37,
+      "actual_farmed": 888.19,
+      "cf_static": 344.84,
+      "loss_static": 147.46,
+      "cf_dynamic": 426.26,
+      "loss_dynamic": 228.89,
+      "evfta_eroded": 42.89,
+      "mean_tariff_wild": 2.86,
+      "pct_shortfall_dyn": 53.7
+    },
+    {
+      "year": 2023,
+      "actual_wild": 169.91,
+      "actual_farmed": 603.47,
+      "cf_static": 322.26,
+      "loss_static": 152.35,
+      "cf_dynamic": 426.15,
+      "loss_dynamic": 256.24,
+      "evfta_eroded": 54.43,
+      "mean_tariff_wild": 2.02,
+      "pct_shortfall_dyn": 60.13
+    }
+  ],
+  "deflection_results": [
+    {
+      "market": "EU27 (Sanctioned)",
+      "code": "EU27",
+      "coef": -1.0061,
+      "se": 0.2076,
+      "sig": "***",
+      "block": "Sanction"
+    },
+    {
+      "market": "South Korea",
+      "code": "KOR",
+      "coef": -0.4669,
+      "se": 0.2256,
+      "sig": "**",
+      "block": "Strict/Regional"
+    },
+    {
+      "market": "Japan (CDS)",
+      "code": "JPN",
+      "coef": -0.1826,
+      "se": 0.1895,
+      "sig": "",
+      "block": "Strict OECD"
+    },
+    {
+      "market": "United States (SIMP)",
+      "code": "USA",
+      "coef": -0.0104,
+      "se": 0.1794,
+      "sig": "",
+      "block": "Strict OECD"
+    },
+    {
+      "market": "ASEAN-5",
+      "code": "ASEAN5",
+      "coef": 0.0012,
+      "se": 0.2329,
+      "sig": "",
+      "block": "Regional"
+    },
+    {
+      "market": "China & Hong Kong",
+      "code": "CHN_HKG",
+      "coef": 0.4745,
+      "se": 0.3151,
+      "sig": "",
+      "block": "Flexible"
+    }
+  ]
+}

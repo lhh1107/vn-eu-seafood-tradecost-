@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--NSI Web Service v10.11.8.0-->
+<message:Structure xmlns:message="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/message" xmlns:structure="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/structure" xmlns:common="http://www.sdmx.org/resources/sdmxml/schemas/v2_1/common">
+  <message:Header>
+    <message:ID>IDREF7006</message:ID>
+    <message:Test>false</message:Test>
+    <message:Prepared>2026-12-17T10:55:09.3776906+01:00</message:Prepared>
+    <message:Sender id="Unknown" />
+    <message:Receiver id="Unknown" />
+  </message:Header>
+  <message:Structures>
+    <structure:Dataflows>
+      <structure:Dataflow id="DSD_ITIC@DF_ITIC" agencyID="OECD.SDD.TPS" version="1.1" isExternalReference="true" isFinal="true" structureURL="https://sdmx.oecd.org/sti-public/rest/dataflow/OECD.SDD.TPS/DSD_ITIC@DF_ITIC/1.1">
+        <common:Annotations>
+          <common:Annotation>
+            <common:AnnotationType>NonProductionDataflow</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">true</common:AnnotationText>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>COMM_HS2017</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_ROW</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>TIME_PERIOD</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_COLUMN</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>METHODOLOGY_TYPE</common:AnnotationTitle>
+            <common:AnnotationType>LAYOUT_FLAG</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>OBS_STATUS=A+I,UNIT_MULT=0,PRODUCT_TYPE=C,FREQ=A,COUNTERPART_AREA=WXOECD</common:AnnotationTitle>
+            <common:AnnotationType>NOT_DISPLAYED</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation id="@SDMX">
+            <common:AnnotationTitle>REF_AREA=AUS,COMM_HS2017=_T,TIME_PERIOD_START=2016</common:AnnotationTitle>
+            <common:AnnotationType>DEFAULT</common:AnnotationType>
+          </common:Annotation>
+          <common:Annotation>
+            <common:AnnotationTitle>UNIT_MEASURE:UNIT_MEASURE</common:AnnotationTitle>
+            <common:AnnotationType>COMBINED_CONCEPTS</common:AnnotationType>
+            <common:AnnotationText xml:lang="en">UNIT_MEASURE:Unit of measure</common:AnnotationText>
+            <common:AnnotationText xml:lang="fr">UNIT_MEASURE:Unité de mesure</common:AnnotationText>
+          </common:Annotation>
+        </common:Annotations>
+        <common:Name xml:lang="en">International transport and insurance costs of merchandise trade (ITIC)</common:Name>
+        <common:Name xml:lang="fr">Coûts de transport et d'assurance du commerce international de marchandises (ITIC)</common:Name>
+        <common:Description xml:lang="en">&lt;p&gt;Transport and insurance costs, usually referred to as CIF/FOB margins, are important determinants of the volume and geography of international trade. The OECD ITIC dataset combines the largest and most detailed cross-country sample of official national statistics on observed CIF-FOB margins with model estimates, providing information on CIF/FOB margins for more than 200 reporters and 240 partners and over 1200 products (HS 2017 at 4 digits), covering the period 1995 to 2024.&lt;/p&gt;
+&lt;p&gt;The OECD ITIC dataset is built in four steps. First, a gravity model is estimated based on the reported CIF/FOB margins at HS 6-digit product level (available for 34 countries). Second, the gravity-model coefficients are used to derive estimates for countries which do not explicitly report CIF/FOB margins. Third, the observations that could not be estimated by the model are derived from the estimated margins using standard statistical techniques. Finally, estimates are calibrated to explicitly reported data for countries that provide incomplete time series of observed margins. The final ITIC dataset consists of a combination of reported data and different types of estimates and includes specific codes which identify the methodology behind each observation.&lt;/p&gt;
+&lt;p&gt;ITIC constitutes an important tool to further the understanding of global value chains and forms a crucial input to the development of coherent and balanced bilateral trade statistics.&lt;/p&gt;
+&lt;p&gt;Note:&lt;/p&gt;
+&lt;li&gt;In ITIC, the reference area corresponds to the importer, while the counterpart area is the exporter.&lt;/li&gt;
+&lt;li&gt; The margin is calculated as (CIF-FOB)/CIF and is the percentage of the CIF value of imports that correspond to the international transport and insurance costs.&lt;/li&gt;
+&lt;li&gt;CIF = Cost, Insurance and Freight&lt;/li&gt;
+&lt;li&gt;FOB = Free on Board&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; For more information on the methodology, please refer to the working paper accompanying this dataset &lt;a href=" https://www.oecd-ilibrary.org/economics/recent-trends-in-transport-and-insurance-costs-and-estimates-at-disaggregated-product-level_b5dbab02-en?crawler=true" &gt;Recent trends in transport and insurance costs and estimates at disaggregated product level&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Users are encouraged to send their questions, or to signal any apparent errors, regarding this database to &lt;a href="mailto:STAT.Contact@oecd.org"&gt;STAT.Contact@oecd.org&lt;/a&gt;&lt;/p&gt;
+&lt;div&gt;&lt;a href="http://www.oecd.org/sdd"&gt;http://www.oecd.org/sdd&lt;/a&gt;&lt;/div&gt;</common:Description>
+        <common:Description xml:lang="fr">&lt;p&gt;Les coûts de transport et d'assurance, généralement désignés sous le nom de marges CAF/FAB, sont des déterminants importants du volume et de la géographie du commerce international. La base de données de l'OCDE ITIC combine l’échantillon le plus important et le plus détaillé par pays partenaire  de statistiques nationales officielles sur les marges CAF/FAB observées avec des estimations de modèle, fournissant des informations sur les marges CAF/FAB pour plus de 200 déclarants et 240 partenaires et plus de 1200 produits (HS 2017 à 4 chiffres), couvrant la période de 1995 à 2022.&lt;/p&gt;
+&lt;p&gt;La base de données ITIC de l'OCDE est construite en quatre étapes. Premièrement, un modèle de gravité est estimé sur la base des marges CAF/FAB déclarées par le pays au niveau du produit SH à 6 chiffres (disponible pour 34 pays). Deuxièmement, les coefficients du modèle de gravité sont utilisés pour dériver des estimations pour les pays qui ne déclarent pas explicitement les marges CAF/FAB. Troisièmement, les observations qui n'ont pas pu être estimées par le modèle sont déduites des marges estimées en utilisant des techniques statistiques standard. Enfin, les estimations sont calibrées sur les données explicitement déclarées pour les pays qui fournissent des séries chronologiques incomplètes de marges observées. La base de données finale ITIC se compose d'une combinaison de données déclarées et de différents types d'estimations et comprend des codes spécifiques qui identifient la méthodologie utilisée pour chaque observation.&lt;/p&gt;
+&lt;p&gt;La base de données ITIC constitue un outil important pour approfondir la compréhension des chaînes de valeur mondiales et constitue un apport crucial au développement de statistiques commerciales bilatérales cohérentes et équilibrées.&lt;/p&gt;&lt;p&gt;Remarque:&lt;/p&gt;
+&lt;li&gt;Dans ITIC, la zone de référence correspond à l'importateur, tandis que la zone de contrepartie est l'exportateur.&lt;/li&gt;
+&lt;li&gt;La marge est calculée comme (CAF-FAB)/CAF et représente le pourcentage de la valeur CAF des importations correspondant aux coûts de transport et d'assurance internationaux.&lt;/li&gt;
+&lt;li&gt;CAF = Coût, Assurance et Fret&lt;/li&gt;
+&lt;li&gt;FAB = Franco à Bord&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt; Pour plus d'informations sur la méthodologie, veuillez-vous référer au document de travail accompagnant cette base de données (uniquement disponible en anglais)&lt;a href="https://www.oecd-ilibrary.org/economics/recent-trends-in-transport-and-insurance-costs-and-estimates-at-disaggregated-product-level_b5dbab02-en?crawler=true" &gt; Recent trends in transport and insurance costs and estimates at disaggregated product level &lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Les utilisateurs sont encouragés à envoyer leurs questions, ou à signaler toute erreur apparente, concernant cette base de données à &lt;a href="mailto:STAT.Contact@oecd.org"&gt;STAT.Contact@oecd.org&lt;/a&gt;&lt;/p&gt;
+&lt;div&gt;&lt;a href="http://www.oecd.org/sdd"&gt;http://www.oecd.org/sdd&lt;/a&gt;&lt;/div&gt;</common:Description>
+      </structure:Dataflow>
+    </structure:Dataflows>
+  </message:Structures>
+</message:Structure>

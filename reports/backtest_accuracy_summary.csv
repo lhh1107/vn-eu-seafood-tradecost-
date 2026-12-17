@@ -1,0 +1,76 @@
+Series,Regime,Update_Freq,N_obs,MAPE_pct,Median_AE_pct,P90_Err_pct,Max_Err_pct
+Deep Sea Freight Services (Ocean),1_Normal_PreCOVID (2017-2019),Monthly (1-mo lag),35,1.01,0.63,2.77,4.42
+Deep Sea Freight Services (Ocean),1_Normal_PreCOVID (2017-2019),Quarterly (M2-M3 vs M1),24,1.52,0.52,4.14,5.53
+Deep Sea Freight Services (Ocean),1_Normal_PreCOVID (2017-2019),Semi-Annual (M2-M6 vs M1),30,1.57,1.19,3.14,6.49
+Deep Sea Freight Services (Ocean),2_Shock_COVID (2020-2022),Monthly (1-mo lag),36,2.25,1.48,4.72,11.57
+Deep Sea Freight Services (Ocean),2_Shock_COVID (2020-2022),Quarterly (M2-M3 vs M1),24,3.16,2.16,7.55,11.57
+Deep Sea Freight Services (Ocean),2_Shock_COVID (2020-2022),Semi-Annual (M2-M6 vs M1),30,5.71,4.59,12.09,16.11
+Deep Sea Freight Services (Ocean),3_Correction (2023),Monthly (1-mo lag),12,4.96,5.08,7.54,10.8
+Deep Sea Freight Services (Ocean),3_Correction (2023),Quarterly (M2-M3 vs M1),8,3.58,3.13,7.49,7.71
+Deep Sea Freight Services (Ocean),3_Correction (2023),Semi-Annual (M2-M6 vs M1),10,5.25,6.01,8.27,10.24
+Deep Sea Freight Services (Ocean),4_Shock_RedSea (2024),Monthly (1-mo lag),12,2.41,2.62,4.33,4.63
+Deep Sea Freight Services (Ocean),4_Shock_RedSea (2024),Quarterly (M2-M3 vs M1),8,4.24,3.61,6.63,7.81
+Deep Sea Freight Services (Ocean),4_Shock_RedSea (2024),Semi-Annual (M2-M6 vs M1),10,5.5,5.16,10.93,11.54
+Deep Sea Freight Services (Ocean),5_New_Equilibrium (2025-2026),Monthly (1-mo lag),23,3.27,2.82,6.55,7.99
+Deep Sea Freight Services (Ocean),5_New_Equilibrium (2025-2026),Quarterly (M2-M3 vs M1),15,2.99,2.71,6.81,9.11
+Deep Sea Freight Services (Ocean),5_New_Equilibrium (2025-2026),Semi-Annual (M2-M6 vs M1),19,5.0,4.41,9.55,11.71
+Deep Sea Freight Services (Ocean),ALL (2017-2026),Monthly (1-mo lag),118,2.37,1.62,5.48,11.57
+Deep Sea Freight Services (Ocean),ALL (2017-2026),Quarterly (M2-M3 vs M1),79,2.78,2.44,6.43,11.57
+Deep Sea Freight Services (Ocean),ALL (2017-2026),Semi-Annual (M2-M6 vs M1),99,4.25,3.09,10.96,16.11
+Deep Sea Freight Total (Ocean),1_Normal_PreCOVID (2017-2019),Monthly (1-mo lag),35,1.01,0.63,2.76,4.42
+Deep Sea Freight Total (Ocean),1_Normal_PreCOVID (2017-2019),Quarterly (M2-M3 vs M1),24,1.52,0.53,4.13,5.52
+Deep Sea Freight Total (Ocean),1_Normal_PreCOVID (2017-2019),Semi-Annual (M2-M6 vs M1),30,1.57,1.18,3.17,6.46
+Deep Sea Freight Total (Ocean),2_Shock_COVID (2020-2022),Monthly (1-mo lag),36,2.25,1.5,4.73,11.57
+Deep Sea Freight Total (Ocean),2_Shock_COVID (2020-2022),Quarterly (M2-M3 vs M1),24,3.16,2.16,7.55,11.57
+Deep Sea Freight Total (Ocean),2_Shock_COVID (2020-2022),Semi-Annual (M2-M6 vs M1),30,5.72,4.59,12.1,16.11
+Deep Sea Freight Total (Ocean),3_Correction (2023),Monthly (1-mo lag),12,4.96,5.08,7.54,10.8
+Deep Sea Freight Total (Ocean),3_Correction (2023),Quarterly (M2-M3 vs M1),8,3.58,3.13,7.49,7.71
+Deep Sea Freight Total (Ocean),3_Correction (2023),Semi-Annual (M2-M6 vs M1),10,5.25,6.01,8.27,10.24
+Deep Sea Freight Total (Ocean),4_Shock_RedSea (2024),Monthly (1-mo lag),12,2.41,2.62,4.33,4.63
+Deep Sea Freight Total (Ocean),4_Shock_RedSea (2024),Quarterly (M2-M3 vs M1),8,4.24,3.61,6.63,7.81
+Deep Sea Freight Total (Ocean),4_Shock_RedSea (2024),Semi-Annual (M2-M6 vs M1),10,5.5,5.16,10.93,11.54
+Deep Sea Freight Total (Ocean),5_New_Equilibrium (2025-2026),Monthly (1-mo lag),23,3.27,2.82,6.55,7.99
+Deep Sea Freight Total (Ocean),5_New_Equilibrium (2025-2026),Quarterly (M2-M3 vs M1),15,2.99,2.71,6.81,9.11
+Deep Sea Freight Total (Ocean),5_New_Equilibrium (2025-2026),Semi-Annual (M2-M6 vs M1),19,5.0,4.41,9.55,11.71
+Deep Sea Freight Total (Ocean),ALL (2017-2026),Monthly (1-mo lag),118,2.37,1.62,5.49,11.57
+Deep Sea Freight Total (Ocean),ALL (2017-2026),Quarterly (M2-M3 vs M1),79,2.78,2.44,6.43,11.57
+Deep Sea Freight Total (Ocean),ALL (2017-2026),Semi-Annual (M2-M6 vs M1),99,4.25,3.08,10.96,16.11
+Marine Cargo Handling (Containers),1_Normal_PreCOVID (2017-2019),Monthly (1-mo lag),35,0.32,0.14,1.07,1.53
+Marine Cargo Handling (Containers),1_Normal_PreCOVID (2017-2019),Quarterly (M2-M3 vs M1),24,0.42,0.25,1.3,1.39
+Marine Cargo Handling (Containers),1_Normal_PreCOVID (2017-2019),Semi-Annual (M2-M6 vs M1),30,0.65,0.55,1.31,2.01
+Marine Cargo Handling (Containers),2_Shock_COVID (2020-2022),Monthly (1-mo lag),36,0.17,0.06,0.47,1.29
+Marine Cargo Handling (Containers),2_Shock_COVID (2020-2022),Quarterly (M2-M3 vs M1),24,0.17,0.05,0.69,1.29
+Marine Cargo Handling (Containers),2_Shock_COVID (2020-2022),Semi-Annual (M2-M6 vs M1),30,0.56,0.18,1.7,1.77
+Marine Cargo Handling (Containers),3_Correction (2023),Monthly (1-mo lag),12,0.46,0.11,1.01,2.08
+Marine Cargo Handling (Containers),3_Correction (2023),Quarterly (M2-M3 vs M1),8,0.94,0.57,2.08,2.1
+Marine Cargo Handling (Containers),3_Correction (2023),Semi-Annual (M2-M6 vs M1),10,1.69,2.04,2.19,3.03
+Marine Cargo Handling (Containers),4_Shock_RedSea (2024),Monthly (1-mo lag),12,0.43,0.11,1.27,1.5
+Marine Cargo Handling (Containers),4_Shock_RedSea (2024),Quarterly (M2-M3 vs M1),8,0.69,0.3,1.6,1.82
+Marine Cargo Handling (Containers),4_Shock_RedSea (2024),Semi-Annual (M2-M6 vs M1),10,1.75,1.95,2.07,2.09
+Marine Cargo Handling (Containers),5_New_Equilibrium (2025-2026),Monthly (1-mo lag),23,0.2,0.0,0.62,1.13
+Marine Cargo Handling (Containers),5_New_Equilibrium (2025-2026),Quarterly (M2-M3 vs M1),15,0.16,0.0,0.61,1.13
+Marine Cargo Handling (Containers),5_New_Equilibrium (2025-2026),Semi-Annual (M2-M6 vs M1),19,0.65,0.54,1.66,1.66
+Marine Cargo Handling (Containers),ALL (2017-2026),Monthly (1-mo lag),118,0.28,0.07,0.91,2.08
+Marine Cargo Handling (Containers),ALL (2017-2026),Quarterly (M2-M3 vs M1),79,0.37,0.07,1.32,2.1
+Marine Cargo Handling (Containers),ALL (2017-2026),Semi-Annual (M2-M6 vs M1),99,0.84,0.65,2.01,3.03
+Scheduled Air Freight (Perishables),1_Normal_PreCOVID (2017-2019),Monthly (1-mo lag),35,0.97,0.57,2.05,3.31
+Scheduled Air Freight (Perishables),1_Normal_PreCOVID (2017-2019),Quarterly (M2-M3 vs M1),24,1.07,0.95,1.92,3.31
+Scheduled Air Freight (Perishables),1_Normal_PreCOVID (2017-2019),Semi-Annual (M2-M6 vs M1),30,1.08,0.85,2.14,3.12
+Scheduled Air Freight (Perishables),2_Shock_COVID (2020-2022),Monthly (1-mo lag),36,1.56,1.36,3.37,6.46
+Scheduled Air Freight (Perishables),2_Shock_COVID (2020-2022),Quarterly (M2-M3 vs M1),24,1.95,2.13,3.95,4.95
+Scheduled Air Freight (Perishables),2_Shock_COVID (2020-2022),Semi-Annual (M2-M6 vs M1),30,2.78,1.99,5.59,11.56
+Scheduled Air Freight (Perishables),3_Correction (2023),Monthly (1-mo lag),12,2.41,1.95,4.27,4.63
+Scheduled Air Freight (Perishables),3_Correction (2023),Quarterly (M2-M3 vs M1),8,1.96,1.2,4.64,6.44
+Scheduled Air Freight (Perishables),3_Correction (2023),Semi-Annual (M2-M6 vs M1),10,4.44,4.43,7.12,9.87
+Scheduled Air Freight (Perishables),4_Shock_RedSea (2024),Monthly (1-mo lag),12,1.79,1.37,3.58,4.66
+Scheduled Air Freight (Perishables),4_Shock_RedSea (2024),Quarterly (M2-M3 vs M1),8,1.75,1.73,2.74,3.64
+Scheduled Air Freight (Perishables),4_Shock_RedSea (2024),Semi-Annual (M2-M6 vs M1),10,2.11,2.24,3.23,3.64
+Scheduled Air Freight (Perishables),5_New_Equilibrium (2025-2026),Monthly (1-mo lag),23,2.61,1.2,4.48,14.2
+Scheduled Air Freight (Perishables),5_New_Equilibrium (2025-2026),Quarterly (M2-M3 vs M1),15,2.33,2.46,3.97,4.58
+Scheduled Air Freight (Perishables),5_New_Equilibrium (2025-2026),Semi-Annual (M2-M6 vs M1),19,3.66,1.72,9.87,13.4
+Scheduled Air Freight (Perishables),ALL (2017-2026),Monthly (1-mo lag),118,1.7,1.16,3.79,14.2
+Scheduled Air Freight (Perishables),ALL (2017-2026),Quarterly (M2-M3 vs M1),79,1.74,1.43,3.79,6.44
+Scheduled Air Freight (Perishables),ALL (2017-2026),Semi-Annual (M2-M6 vs M1),99,2.53,1.51,6.25,13.4
+ECB EUR/USD Exchange Rate (Daily 2019-2026),ALL (2019-2026),Weekly snapshot,1623,0.49,0.36,1.04,4.2
+ECB EUR/USD Exchange Rate (Daily 2019-2026),ALL (2019-2026),Monthly snapshot,1943,1.15,0.91,2.44,6.0
+ECB EUR/USD Exchange Rate (Daily 2019-2026),ALL (2019-2026),Quarterly snapshot,2007,1.92,1.34,4.7,8.99

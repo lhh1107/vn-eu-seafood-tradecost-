@@ -1,0 +1,24 @@
+# Node & Vite build artifacts
+node_modules/
+web/node_modules/
+web/dist/
+web/dist-ssr/
+*.tsbuildinfo
+*.local
+
+# Vercel local metadata
+.vercel/
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.log

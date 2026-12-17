@@ -1,0 +1,16 @@
+snapshot_date,origin_port,dest_cluster,dest_ports,equipment,carrier_or_source,ocean_freight_usd,eu_ets_usd,origin_local_usd,dest_local_eur,transit_days_min,transit_days_max,is_all_in,source_type,notes
+2026-12-17,VNSGN,NORTH_EUROPE,Rotterdam/Hamburg/Antwerp,20RF,Market_Low_Benchmark,2400,128,250,320,30,36,false,public_benchmark,Public 2026 Vietnam-North Europe 20RF lower bound
+2026-12-17,VNSGN,NORTH_EUROPE,Rotterdam/Hamburg/Antwerp,20RF,Market_Mid_Benchmark,3300,135,320,420,32,40,false,public_benchmark,Public 2026 Vietnam-North Europe 20RF midpoint
+2026-12-17,VNSGN,NORTH_EUROPE,Rotterdam/Hamburg/Antwerp,20RF,Market_High_Benchmark,4200,180,400,520,36,44,false,public_benchmark,Public 2026 Vietnam-North Europe 20RF peak/PSS
+2026-12-17,VNSGN,NORTH_EUROPE,Rotterdam/Hamburg/Antwerp,40HRF,Market_Low_Benchmark,4000,255,300,350,30,36,false,public_benchmark,Public 2026 HCM-Rotterdam/Hamburg/Antwerp 40HRF lower bound; Maersk ETS 222-255 EUR
+2026-12-17,VNSGN,NORTH_EUROPE,Rotterdam/Hamburg/Antwerp,40HRF,Market_Mid_Benchmark,5600,275,400,450,32,42,false,public_benchmark,Public 2026 HCM-North Europe 40HRF midpoint (WCI Dec 10 dry=4244; FBX11=4450)
+2026-12-17,VNSGN,NORTH_EUROPE,Rotterdam/Hamburg/Antwerp,40HRF,Market_High_Benchmark,7200,380,550,580,36,44,false,public_benchmark,Public 2026 HCM-North Europe 40HRF peak/pre-CNY/PSS
+2026-12-17,VNHPH,NORTH_EUROPE,Rotterdam/Hamburg/Antwerp,40HRF,Market_Low_Benchmark,4150,255,320,350,34,40,false,public_benchmark,Hai Phong adds ~100-300 USD feeder leg vs HCM
+2026-12-17,VNHPH,NORTH_EUROPE,Rotterdam/Hamburg/Antwerp,40HRF,Market_Mid_Benchmark,5800,275,420,450,36,46,false,public_benchmark,Hai Phong to North Europe 40HRF midpoint
+2026-12-17,VNHPH,NORTH_EUROPE,Rotterdam/Hamburg/Antwerp,40HRF,Market_High_Benchmark,7450,380,580,580,40,48,false,public_benchmark,Hai Phong to North Europe 40HRF peak
+2026-12-17,VNSGN,WEST_MED,Valencia/Vigo/Algeciras,40HRF,Market_Low_Benchmark,4500,220,300,350,33,38,false,public_benchmark,Public 2026 HCM-Valencia/Vigo 40HRF lower bound
+2026-12-17,VNSGN,WEST_MED,Valencia/Vigo/Algeciras,40HRF,Market_Mid_Benchmark,5500,245,400,450,35,42,false,public_benchmark,Public 2026 HCM-West Med 40HRF midpoint
+2026-12-17,VNSGN,WEST_MED,Valencia/Vigo/Algeciras,40HRF,Market_High_Benchmark,6750,340,550,580,38,45,false,public_benchmark,Public 2026 HCM-West Med 40HRF incl. PSS 500-750 USD
+2026-12-17,VNSGN,EAST_CENTRAL_MED,Genoa/Koper/Trieste/Piraeus,40HRF,Market_Low_Benchmark,4600,210,300,350,33,38,false,public_benchmark,Public 2026 HCM-Genoa/Koper 40HRF lower bound
+2026-12-17,VNSGN,EAST_CENTRAL_MED,Genoa/Koper/Trieste/Piraeus,40HRF,Market_Mid_Benchmark,6000,240,400,460,35,42,false,public_benchmark,Public 2026 HCM-Med 40HRF midpoint (WCI Genoa Dec 10 dry=5793; FBX13=7030)
+2026-12-17,VNSGN,EAST_CENTRAL_MED,Genoa/Koper/Trieste/Piraeus,40HRF,Market_High_Benchmark,7600,340,550,600,38,46,false,public_benchmark,Public 2026 HCM-Med 40HRF peak Dec 2026

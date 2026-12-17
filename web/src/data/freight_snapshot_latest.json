@@ -1,0 +1,232 @@
+{
+  "generated_at_utc": "2026-12-17T18:12:02Z",
+  "update_cadence_recommended": "biweekly_or_monthly",
+  "fx_ecb": {
+    "source": "European Central Bank (ECB SDMX API)",
+    "date": "2026-12-17",
+    "eur_to_usd": 1.0711,
+    "usd_to_eur": 0.93362
+  },
+  "bls_ppi_latest": {
+    "PCU4831114831115": {
+      "latest_month": "2026-11",
+      "value": 600.36,
+      "mom_pct": 2.9
+    },
+    "PCU4883204883208": {
+      "latest_month": "2026-11",
+      "value": 169.114,
+      "mom_pct": 0.0
+    },
+    "PCU481112481112": {
+      "latest_month": "2026-11",
+      "value": 192.39,
+      "mom_pct": 4.24
+    }
+  },
+  "eurostat_sppi_latest": {
+    "BE": {
+      "latest_quarter": "2026-Q2",
+      "index_2021_100": 101.8,
+      "qoq_pct": -30.08
+    },
+    "DE": {
+      "latest_quarter": "2026-Q2",
+      "index_2021_100": 92.9,
+      "qoq_pct": 22.08
+    },
+    "ES": {
+      "latest_quarter": "2026-Q3",
+      "index_2021_100": 121.4,
+      "qoq_pct": -2.8
+    },
+    "EU27_2020": {
+      "latest_quarter": "2026-Q2",
+      "index_2021_100": 96.3,
+      "qoq_pct": 11.2
+    },
+    "IT": {
+      "latest_quarter": "2026-Q3",
+      "index_2021_100": 144.4,
+      "qoq_pct": 7.52
+    },
+    "NL": {
+      "latest_quarter": "2026-Q3",
+      "index_2021_100": 140.9,
+      "qoq_pct": 9.48
+    }
+  },
+  "public_indices_reference": {
+    "as_of": "2026-12-10",
+    "drewry_wci_shanghai_rotterdam_40dry_usd": 4244,
+    "drewry_wci_shanghai_genoa_40dry_usd": 5793,
+    "fbx11_asia_north_europe_40dry_usd": 4450,
+    "fbx13_asia_med_40dry_usd": 7030
+  },
+  "eu_port_regulatory_tariffs": {
+    "rotterdam_reefer_demurrage_eur_per_day": {
+      "plug_in_electricity_included": true,
+      "free_time_days_default": 3,
+      "tiers": [
+        {
+          "from_day": 4,
+          "to_day": 7,
+          "eur_per_day": 110
+        },
+        {
+          "from_day": 8,
+          "to_day": 14,
+          "eur_per_day": 155
+        },
+        {
+          "from_day": 15,
+          "to_day": 999,
+          "eur_per_day": 190
+        }
+      ],
+      "source": "Maersk & Hapag-Lloyd Netherlands Sea Terminal Reefer Tariff reference"
+    },
+    "nvwa_bcp_veterinary_fee_eur": {
+      "weekday_per_kg": 0.01377,
+      "night_weekend_per_kg": 0.01788,
+      "min_eur": 82.62,
+      "max_eur": 633.42,
+      "extra_inspection_per_hour_eur": 150.0,
+      "high_risk_iuu_intervention_eur": 676.76,
+      "source": "NVWA Netherlands Official Controls Tariff (EU Reg. 2017/625)"
+    }
+  },
+  "reefer_routes": {
+    "latest_quote_date": "2026-12-17",
+    "quote_age_days": 1,
+    "stale_warning": false,
+    "routes": [
+      {
+        "origin_port": "VNHPH",
+        "dest_cluster": "NORTH_EUROPE",
+        "dest_ports": "Rotterdam/Hamburg/Antwerp",
+        "equipment": "40HRF",
+        "n_quotes": 3,
+        "ocean_freight_usd": {
+          "min": 4150.0,
+          "median": 5800.0,
+          "max": 7450.0,
+          "spread_pct": 56.9
+        },
+        "eu_ets_usd_median": 275.0,
+        "origin_local_usd_median": 420.0,
+        "dest_local_eur_median": 450.0,
+        "transit_days": [
+          34,
+          48
+        ],
+        "sources": [
+          "Market_Low_Benchmark",
+          "Market_Mid_Benchmark",
+          "Market_High_Benchmark"
+        ]
+      },
+      {
+        "origin_port": "VNSGN",
+        "dest_cluster": "EAST_CENTRAL_MED",
+        "dest_ports": "Genoa/Koper/Trieste/Piraeus",
+        "equipment": "40HRF",
+        "n_quotes": 3,
+        "ocean_freight_usd": {
+          "min": 4600.0,
+          "median": 6000.0,
+          "max": 7600.0,
+          "spread_pct": 50.0
+        },
+        "eu_ets_usd_median": 240.0,
+        "origin_local_usd_median": 400.0,
+        "dest_local_eur_median": 460.0,
+        "transit_days": [
+          33,
+          46
+        ],
+        "sources": [
+          "Market_Low_Benchmark",
+          "Market_Mid_Benchmark",
+          "Market_High_Benchmark"
+        ]
+      },
+      {
+        "origin_port": "VNSGN",
+        "dest_cluster": "NORTH_EUROPE",
+        "dest_ports": "Rotterdam/Hamburg/Antwerp",
+        "equipment": "20RF",
+        "n_quotes": 3,
+        "ocean_freight_usd": {
+          "min": 2400.0,
+          "median": 3300.0,
+          "max": 4200.0,
+          "spread_pct": 54.5
+        },
+        "eu_ets_usd_median": 135.0,
+        "origin_local_usd_median": 320.0,
+        "dest_local_eur_median": 420.0,
+        "transit_days": [
+          30,
+          44
+        ],
+        "sources": [
+          "Market_Low_Benchmark",
+          "Market_Mid_Benchmark",
+          "Market_High_Benchmark"
+        ]
+      },
+      {
+        "origin_port": "VNSGN",
+        "dest_cluster": "NORTH_EUROPE",
+        "dest_ports": "Rotterdam/Hamburg/Antwerp",
+        "equipment": "40HRF",
+        "n_quotes": 3,
+        "ocean_freight_usd": {
+          "min": 4000.0,
+          "median": 5600.0,
+          "max": 7200.0,
+          "spread_pct": 57.1
+        },
+        "eu_ets_usd_median": 275.0,
+        "origin_local_usd_median": 400.0,
+        "dest_local_eur_median": 450.0,
+        "transit_days": [
+          30,
+          44
+        ],
+        "sources": [
+          "Market_Low_Benchmark",
+          "Market_Mid_Benchmark",
+          "Market_High_Benchmark"
+        ]
+      },
+      {
+        "origin_port": "VNSGN",
+        "dest_cluster": "WEST_MED",
+        "dest_ports": "Valencia/Vigo/Algeciras",
+        "equipment": "40HRF",
+        "n_quotes": 3,
+        "ocean_freight_usd": {
+          "min": 4500.0,
+          "median": 5500.0,
+          "max": 6750.0,
+          "spread_pct": 40.9
+        },
+        "eu_ets_usd_median": 245.0,
+        "origin_local_usd_median": 400.0,
+        "dest_local_eur_median": 450.0,
+        "transit_days": [
+          33,
+          45
+        ],
+        "sources": [
+          "Market_Low_Benchmark",
+          "Market_Mid_Benchmark",
+          "Market_High_Benchmark"
+        ]
+      }
+    ]
+  },
+  "errors": []
+}
