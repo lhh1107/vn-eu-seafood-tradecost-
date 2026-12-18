@@ -10,6 +10,20 @@ export interface GeParams {
   lwe: number;      // Live-weight conversion factor (default 2.10)
 }
 
+export interface PartnerTradeDelta {
+  region: string;
+  baseMusd: number;
+  newMusd: number;
+  deltaMusd: number;
+  deltaPct: number;
+}
+
+export interface RegionWelfareDelta {
+  region: string;
+  sectorPct: number;
+  macroPct: number;
+}
+
 export interface GeOutcome {
   vnmEuBase: number;
   vnmEuNew: number;
@@ -23,10 +37,14 @@ export interface GeOutcome {
   nonEuReallocMusd: number;
   chnReallocMusd: number;
   iterations: number;
+  exportsByPartner: PartnerTradeDelta[];
+  welfareByRegion: RegionWelfareDelta[];
   // Bioeconomic MSY metrics
   pLandedUsdPerTon: number;
   incrementalCatchTonnes: number;
+  netFleetCatchTonnes: number;
   totalCatchMt: number;
+  netFleetTotalCatchMt: number;
   pctBioMsyMean: number;    // 2.45M t
   pctBioMsyUpper: number;   // 2.63M t
   pctPolicyTac2030: number; // 2.80M t
@@ -137,9 +155,26 @@ function solveGeCore(
   const nonEuReallocMusd =
     vnmRowPrime - XPrime[0][0] - XPrime[0][1] - (vnmRowBase - XBase[0][0] - XBase[0][1]);
 
+  const exportsByPartner: PartnerTradeDelta[] = REGIONS.map((region, j) => {
+    const baseMusd = XBase[0][j];
+    const newMusd = XPrime[0][j];
+    const deltaMusd = newMusd - baseMusd;
+    const deltaPct = baseMusd > 0 ? (deltaMusd / baseMusd) * 100.0 : 0;
+    return { region, baseMusd, newMusd, deltaMusd, deltaPct };
+  });
+
+  const welfareByRegion: RegionWelfareDelta[] = REGIONS.map((region, i) => ({
+    region,
+    sectorPct: welfSec[i],
+    macroPct: welfMac[i],
+  }));
+
   const pLanded = PARAMS.p_product_usd_t / lwe;
   const incCatchTonnes = etaS === 0 ? 0 : ((vnmEuNew - vnmEuBase) * 1e6) / pLanded;
+  const netFleetCatchTonnes =
+    etaS === 0 ? 0 : ((Math.pow(wHat[0], etaS) - 1.0) * YBase[0] * 1e6) / pLanded;
   const totalCatchMt = PARAMS.base_catch_mt + incCatchTonnes / 1e6;
+  const netFleetTotalCatchMt = PARAMS.base_catch_mt + netFleetCatchTonnes / 1e6;
 
   return {
     vnmEuBase,
@@ -154,9 +189,13 @@ function solveGeCore(
     nonEuReallocMusd,
     chnReallocMusd,
     iterations,
+    exportsByPartner,
+    welfareByRegion,
     pLandedUsdPerTon: pLanded,
     incrementalCatchTonnes: incCatchTonnes,
+    netFleetCatchTonnes,
     totalCatchMt,
+    netFleetTotalCatchMt,
     pctBioMsyMean: (totalCatchMt / PARAMS.msy_ceilings_mt.rimf_bio_msy_mean) * 100.0,
     pctBioMsyUpper: (totalCatchMt / PARAMS.msy_ceilings_mt.rimf_bio_msy_upper) * 100.0,
     pctPolicyTac2030: (totalCatchMt / PARAMS.msy_ceilings_mt.policy_tac_2030) * 100.0,
