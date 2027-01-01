@@ -1,11 +1,11 @@
 {
-  "generated_at_utc": "2026-12-18T04:20:02Z",
+  "generated_at_utc": "2027-01-01T09:13:42Z",
   "update_cadence_recommended": "biweekly_or_monthly",
   "fx_ecb": {
     "source": "European Central Bank (ECB SDMX API)",
-    "date": "2026-12-17",
-    "eur_to_usd": 1.0711,
-    "usd_to_eur": 0.93362
+    "date": "2026-12-31",
+    "eur_to_usd": 1.0585,
+    "usd_to_eur": 0.944733
   },
   "bls_ppi_latest": {
     "PCU4831114831115": {
@@ -26,14 +26,14 @@
   },
   "eurostat_sppi_latest": {
     "BE": {
-      "latest_quarter": "2026-Q2",
-      "index_2021_100": 101.8,
-      "qoq_pct": -30.08
+      "latest_quarter": "2026-Q3",
+      "index_2021_100": 116.7,
+      "qoq_pct": 14.64
     },
     "DE": {
-      "latest_quarter": "2026-Q2",
-      "index_2021_100": 92.9,
-      "qoq_pct": 22.08
+      "latest_quarter": "2026-Q3",
+      "index_2021_100": 102.5,
+      "qoq_pct": 10.33
     },
     "ES": {
       "latest_quarter": "2026-Q3",
@@ -98,7 +98,7 @@
   },
   "reefer_routes": {
     "latest_quote_date": "2026-12-17",
-    "quote_age_days": 1,
+    "quote_age_days": 15,
     "stale_warning": false,
     "routes": [
       {
